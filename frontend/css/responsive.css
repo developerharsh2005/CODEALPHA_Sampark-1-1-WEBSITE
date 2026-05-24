@@ -1,0 +1,34 @@
+@media (min-width: 768px) {
+  .nav-links { display: flex; }
+  .bottom-nav { display: none; }
+  .layout { padding-bottom: 40px; }
+  .profile-header { grid-template-columns: auto minmax(0, 1fr); align-items: start; }
+  .auth-hero { grid-template-columns: minmax(0, 1.08fr) minmax(360px, .92fr); align-items: start; }
+  .auth-copy { display: grid; align-content: center; }
+  .auth-points { grid-template-columns: repeat(3, 1fr); }
+  .founder-card { grid-template-columns: 260px minmax(0, 1fr); align-items: center; }
+}
+
+@media (min-width: 1024px) {
+  .layout {
+    grid-template-columns: minmax(0, 720px) 320px;
+    align-items: start;
+  }
+  .sidebar {
+    display: grid;
+    gap: 16px;
+    position: sticky;
+    top: 84px;
+  }
+}
+
+@media (max-width: 767px) {
+  .auth-copy h1 { font-size: 2.15rem; }
+  .auth-copy, .auth-card { padding: 20px; }
+  .connection-map { min-height: 150px; }
+  body[data-page="auth"] .nav-links { display: flex; gap: 4px; }
+  body[data-page="auth"] .nav-link[href="/feed"],
+  body[data-page="auth"] .nav-link[href="/explore"] {
+    display: none;
+  }
+}
