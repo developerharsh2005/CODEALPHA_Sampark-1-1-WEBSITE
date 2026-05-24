@@ -34,7 +34,8 @@ python manage.py seed_demo
 python manage.py runserver 127.0.0.1:8000
 ```
 
-Open [http://127.0.0.1:8000](http://127.0.0.1:8000). Demo accounts are `ava`, `miles`, `noor`, `sofia`, and `kai`, all with password `DemoPass!123`.
+Open [http://127.0.0.1:8000](http://127.0.0.1:8000).
+
 
 ## Production Notes
 
