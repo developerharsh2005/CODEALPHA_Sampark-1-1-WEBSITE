@@ -156,7 +156,7 @@ function renderAbout() {
         </p>
       </div>
       <article class="founder-card">
-        <img class="founder-photo" src="/frontend/assets/founder-harsh.svg" alt="Founder portrait">
+        <img class="founder-photo" src="/frontend/assets/harsh.png" alt="Founder portrait">
         <div class="founder-details">
           <p class="eyebrow">Founder</p>
           <h2>Harsh</h2>
